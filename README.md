@@ -163,11 +163,14 @@ Kitchen Organization has held-out footage but no held-out score, and that is
 deliberate: the task is easy enough that the number would not be informative, so
 the clip stands as a qualitative result.
 
-The `Paper` button points at arXiv:2608.10860 and the `Code` button at
-github.com/geyan21/flex-pi, each wired in two places: the nav actions and the
+The `Paper` button points at arXiv:2608.10860, the `Code` button at
+github.com/geyan21/flex-pi and the `Hugging Face` button at huggingface.co/flex-pi
+(checkpoints and datasets), each wired in two places: the nav actions and the
 `.links` block of `index.html`. The hero buttons are bare labels — the icon and
 the destination are redundant at that size — while the nav keeps its small
-chips, where the label alone is easy to miss.
+chips, where the label alone is easy to miss. `Hugging Face` has no chip: its
+label already names the destination, and the org holds more than one kind of
+thing, so no single content label fits.
 
 `Thread` is the exception: it links the announcement post and sits in the hero
 row only. The nav is the persistent set, and a link that is read once does not
